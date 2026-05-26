@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Available Meets | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-required-role="student">
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="student-board.html">Student Board</a>
+      <a href="mentors.html">Find Teachers</a>
+      <a href="dashboard.html">Profile</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="page-title">
+        <h1>Available Meets</h1>
+        <p>Student join area. Request the mentor-hosted link and join when available.</p>
+      </div>
+      <button class="button secondary" id="refreshMeets" type="button">Refresh</button>
+    </div>
+
+    <section id="availableMeetList" class="live-meet-grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+

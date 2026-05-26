@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Host Meet | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-required-role="mentor">
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="mentor-board.html">Mentor Board</a>
+      <a href="dashboard.html">Dashboard</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-title">
+      <h1>Host a Meet</h1>
+      <p>Mentor-only hosting area. Students should use the Student Board to request and join.</p>
+    </div>
+
+    <p id="message" class="message" hidden></p>
+
+    <form id="hostMeetForm" class="panel form">
+      <label>
+        Select teacher
+        <select id="hostTeacher" name="teacherId" required></select>
+      </label>
+      <label>
+        Meet title
+        <input name="title" placeholder="Physics live doubt session" required>
+      </label>
+      <label>
+        Available from
+        <input name="availableAt" type="datetime-local" required>
+      </label>
+      <button class="button dark" type="submit">Host Meet Now</button>
+    </form>
+
+    <section class="panel meet-host-result" id="hostMeetResult" hidden></section>
+
+    <section class="panel">
+      <h2>Your Hosted Meets & Requests</h2>
+      <div id="hostedMeetList" class="match-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,38 @@
+ROLE-SEPARATED VIDEO CALL PROJECT
+
+Open this folder in VS Code:
+C:\Users\91831\OneDrive\CHEMISTRY\OneDrive\Documents\quant craft\mentorconnected-role-separated
+
+Run:
+npm.cmd start
+
+If old changes are not showing, run:
+restart-server.bat
+
+Then open:
+http://localhost:3001
+
+Mentor laptop:
+http://localhost:3001/mentor-login.html
+http://localhost:3001/mentor-board.html
+
+Student laptop on same WiFi:
+Use the WiFi URL printed by the server, for example:
+http://YOUR-MENTOR-LAPTOP-IP:3001/student-login.html
+
+Current server may print something like:
+http://10.10.160.103:3001/student-login.html
+
+Important:
+Do not use Live Server on port 5500 for host-meet.html.
+Live Server only opens static files, so API pages show "Server is not running".
+Use npm.cmd start so the backend API, frontend, meet storage, and video-call links run together.
+
+Flow:
+1. Mentor login/register and complete mentor verification.
+2. Mentor creates meet from Mentor Board.
+3. Share the Student Join Page URL shown in Hosted Meets.
+4. Student opens that URL from another laptop on the same WiFi.
+5. Student requests to join.
+6. Mentor allows the student request.
+7. Student joins video call and submits feedback/rating after ending the call.

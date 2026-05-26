@@ -1,0 +1,11 @@
+{
+  "name": "mentorconnected-role-separated",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Role-separated Mentor Connect project with dedicated student and mentor pages.",
+  "scripts": {
+    "start": "node backend/server.js",
+    "backend": "node backend/server.js",
+    "check": "node --check backend/server.js && node --check frontend/app.js && node --check \"frontend/app (1).js\""
+  }
+}

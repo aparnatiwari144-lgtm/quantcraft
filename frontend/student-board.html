@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Board | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="student-app-page" data-required-role="student">
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="student-board.html">Student Board</a>
+      <a href="mentors.html">Find Teachers</a>
+      <a href="dashboard.html">Student Profile</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="student-dashboard-hero">
+      <div>
+        <span class="role-pill">Student learning board</span>
+        <h1>Choose your mentor session.</h1>
+        <p>Request access, wait for mentor approval, join the secure video call, and submit feedback when the class ends.</p>
+        <div class="student-action-row">
+          <a class="button secondary" href="mentors.html">Find Teachers</a>
+          <a class="button secondary" href="dashboard.html">Profile</a>
+          <button class="button" id="refreshMeets" type="button">Refresh Meets</button>
+        </div>
+      </div>
+      <aside class="student-mini-phone">
+        <div class="student-mini-card active">Request</div>
+        <div class="student-mini-card">Allow</div>
+        <div class="student-mini-card">Join</div>
+        <div class="student-mini-card">Feedback</div>
+      </aside>
+    </section>
+
+    <section class="student-subject-strip" aria-label="Subject shortcuts">
+      <a href="mentors.html">Mathematics</a>
+      <a href="mentors.html">Physics</a>
+      <a href="mentors.html">Chemistry</a>
+      <a href="meets.html">Live Meets</a>
+    </section>
+
+    <section id="availableMeetList" class="live-meet-grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+

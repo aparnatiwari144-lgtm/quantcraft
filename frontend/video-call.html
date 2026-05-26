@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Call | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="mentors.html">Find Teachers</a>
+      <a href="student-board.html">Student Board</a>
+      <a href="mentor-board.html">Mentor Board</a>
+      <a href="host-meet.html">Host Meet</a>
+      <a href="dashboard.html">Dashboard</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>Video Calling Session</h1>
+      <p>Join the live mentor session here. The meeting provider will ask for camera and microphone permission.</p>
+    </div>
+
+    <section class="video-layout">
+      <article class="panel call-details">
+        <h2 id="callTitle">Mentor Connect Call</h2>
+        <p id="callMeta">Loading session details...</p>
+        <p id="message" class="message" hidden></p>
+        <div class="call-actions">
+          <a class="button" id="openExternalCall" href="#" target="_blank" rel="noreferrer">Open Full Call</a>
+          <button class="button secondary" id="completeCall" type="button">End Call & Give Feedback</button>
+          <a class="button secondary" href="dashboard.html">Back to Dashboard</a>
+        </div>
+
+        <section class="call-request-panel" id="videoJoinRequests" hidden></section>
+
+        <form id="ratingForm" class="rating-form" hidden>
+          <h3>Rate this interaction</h3>
+          <label>
+            Rating
+            <span class="rating-row">
+              <input id="ratingScore" type="range" min="1" max="5" step="0.5" value="5">
+              <strong><span id="ratingValue">5.0</span> star</strong>
+            </span>
+          </label>
+          <label>
+            Feedback
+            <textarea id="ratingFeedback" rows="4" placeholder="Share how helpful the session was"></textarea>
+          </label>
+          <button class="button" type="submit">Save Rating</button>
+        </form>
+
+        <div id="ratingResult" class="rating-result" hidden></div>
+      </article>
+
+      <section class="video-frame-card">
+        <iframe
+          id="videoFrame"
+          title="Mentor Connect video call"
+          allow="camera; microphone; fullscreen; display-capture"
+          referrerpolicy="no-referrer"
+        ></iframe>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+

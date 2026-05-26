@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Register | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="student-app-page">
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="student-login.html">Student Login</a>
+      <a href="mentors.html">Find Teachers</a>
+      <a href="verify.html">Verify Email</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="student-onboarding-hero">
+      <div>
+        <span class="badge">Choose your learning track</span>
+        <h1>Create your student profile.</h1>
+        <p>Tell mentors what you need help with. Your profile connects to teacher search, join requests, video calls, and feedback.</p>
+      </div>
+      <div class="interest-grid" aria-label="Learning interests">
+        <span>Maths</span>
+        <span>Physics</span>
+        <span>Chemistry</span>
+        <span>Biology</span>
+        <span>Reasoning</span>
+        <span>Library</span>
+      </div>
+    </section>
+    <div id="message" hidden></div>
+    <section class="panel student-form-panel">
+      <form id="studentForm" class="form two">
+        <label>Name<input name="name" required></label>
+        <label>Email<input name="email" type="email" required></label>
+        <label>Password<input name="password" type="password" minlength="6" required></label>
+        <label>College<input name="college" required></label>
+        <label class="full">Problem Title<input name="problemTitle" placeholder="Need help with calculus, organic chemistry, or physics numericals" required></label>
+        <label class="full">Problem Details<textarea name="problem" rows="4" placeholder="Explain your doubt, class, exam target, and preferred subject"></textarea></label>
+        <label class="full">Required Skills<input name="skills" placeholder="Maths, Chemistry, Physics" required></label>
+        <button class="button" type="submit">Create Student Account</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+

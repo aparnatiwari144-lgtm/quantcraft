@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="student-board.html">Student Board</a>
+      <a href="mentor-board.html">Mentor Board</a>
+      <a href="mentors.html">Find Teachers</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>Dashboard</h1>
+      <p>Track mentors, student problems, shortlisted matches, video sessions, ratings, and badges.</p>
+    </div>
+    <section class="dashboard-grid">
+      <article class="panel metric"><strong data-total-mentors>0</strong><span>Mentors</span></article>
+      <article class="panel metric"><strong data-total-students>0</strong><span>Students</span></article>
+      <article class="panel metric"><strong data-total-sessions>0</strong><span>Video Sessions</span></article>
+    </section>
+    <section id="mentorAvailabilityPanel" class="panel" hidden>
+      <h2>Update Your Availability Link</h2>
+      <p class="muted">Paste your booking, Google Meet, Calendly, or availability page link. Students will see it on your profile and dashboard.</p>
+      <div id="message" hidden></div>
+      <form id="availabilityLinkForm" class="form">
+        <label>Availability Link
+          <input name="availabilityLink" type="url" placeholder="https://calendly.com/your-name/session">
+        </label>
+        <button class="button" type="submit">Save Availability Link</button>
+      </form>
+    </section>
+    <section id="latestMatchesPanel" class="panel">
+      <h2>Latest Matches</h2>
+      <div id="matchList" class="match-list"></div>
+    </section>
+    <section id="studentAvailabilityPanel" class="panel">
+      <h2>Mentor Availability Links</h2>
+      <p class="muted">Students can open the mentor-provided availability link directly from here.</p>
+      <div id="availabilityLinkList" class="match-list"></div>
+    </section>
+    <section id="videoSessionsPanel" class="panel">
+      <h2>Video Sessions</h2>
+      <div id="sessionList" class="match-list"></div>
+    </section>
+    <section id="ratingsPanel" class="panel">
+      <h2>Ratings & Badges</h2>
+      <div id="ratingList" class="match-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+

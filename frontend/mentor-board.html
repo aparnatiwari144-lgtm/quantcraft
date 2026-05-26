@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentor Board | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-required-role="mentor">
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="mentor-board.html">Mentor Board</a>
+      <a href="dashboard.html">Mentor Dashboard</a>
+      <a href="host-meet.html">Host Meet</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="role-hero mentor-role">
+      <div>
+        <span class="role-pill">Mentor only</span>
+        <h1>Mentor Board</h1>
+        <p>Only mentor-related options are shown here: host live meet, manage availability, and see hosted meet links.</p>
+      </div>
+      <a class="button secondary" href="dashboard.html">Mentor Dashboard</a>
+    </section>
+
+    <p id="message" class="message" hidden></p>
+
+    <section class="board-grid">
+      <form id="hostMeetForm" class="panel form">
+        <h2>Create Meet</h2>
+        <label>
+          Select mentor
+          <select id="hostTeacher" name="teacherId" required></select>
+        </label>
+        <label>
+          Meet title
+          <input name="title" placeholder="Physics live doubt session" required>
+        </label>
+        <label>
+          Available from
+          <input name="availableAt" type="datetime-local" required>
+        </label>
+        <button class="button dark" type="submit">Host Meet Now</button>
+      </form>
+
+      <section class="panel">
+        <h2>Your Hosted Meets</h2>
+        <div id="hostedMeetList" class="match-list"></div>
+      </section>
+    </section>
+
+    <section class="panel meet-host-result" id="hostMeetResult" hidden></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+

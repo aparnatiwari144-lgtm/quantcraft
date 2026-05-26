@@ -1,0 +1,124 @@
+[
+  {
+    "id": "meet-1779733198238-7fa0b2b023fcc",
+    "roomName": "mentor-connect-live-meet-1779733198238-7fa0b2b023fcc",
+    "teacherId": "maths-aarav",
+    "teacherName": "Aman Sir",
+    "subject": "Maths",
+    "title": "ddt",
+    "status": "available",
+    "joinRequests": [
+      {
+        "id": "request-1779733251522-9cc07eb8f85128",
+        "studentId": "student-demo",
+        "studentEmail": "student@example.com",
+        "studentName": "Demo Student",
+        "status": "approved",
+        "requestedAt": "2026-05-25T18:20:51.522Z",
+        "approvedAt": "2026-05-25T18:27:25.045Z"
+      }
+    ],
+    "availableAt": "2026-05-25T23:49",
+    "createdAt": "2026-05-25T18:19:58.238Z",
+    "joinUrl": "http://127.0.0.1:3001/video-call.html?room=mentor-connect-live-meet-1779733198238-7fa0b2b023fcc",
+    "externalUrl": "https://meet.jit.si/mentor-connect-live-meet-1779733198238-7fa0b2b023fcc"
+  },
+  {
+    "id": "meet-1779733018203-bf1c84dd1a1738",
+    "roomName": "mentor-connect-live-meet-1779733018203-bf1c84dd1a1738",
+    "teacherId": "maths-aarav",
+    "teacherName": "Aman Sir",
+    "subject": "Maths",
+    "title": "dsa",
+    "status": "available",
+    "joinRequests": [
+      {
+        "id": "request-1779746584710-0e39ce9b27a498",
+        "studentId": "student-demo",
+        "studentEmail": "student@example.com",
+        "studentName": "Demo Student",
+        "status": "pending",
+        "requestedAt": "2026-05-25T22:03:04.710Z"
+      }
+    ],
+    "availableAt": "2026-05-25T23:46",
+    "createdAt": "2026-05-25T18:16:58.203Z",
+    "joinUrl": "http://127.0.0.1:3001/video-call.html?room=mentor-connect-live-meet-1779733018203-bf1c84dd1a1738",
+    "externalUrl": "https://meet.jit.si/mentor-connect-live-meet-1779733018203-bf1c84dd1a1738"
+  },
+  {
+    "id": "meet-1779731938182-05ab5dcf63f868",
+    "roomName": "mentor-connect-live-meet-1779731938182-05ab5dcf63f868",
+    "teacherId": "maths-aarav",
+    "teacherName": "Aman Sir",
+    "subject": "Maths",
+    "title": "evs",
+    "status": "available",
+    "availableAt": "2026-05-25T23:28",
+    "createdAt": "2026-05-25T17:58:58.184Z",
+    "joinUrl": "http://localhost:3001/video-call.html?room=mentor-connect-live-meet-1779731938182-05ab5dcf63f868",
+    "externalUrl": "https://meet.jit.si/mentor-connect-live-meet-1779731938182-05ab5dcf63f868",
+    "joinRequests": [
+      {
+        "id": "request-1779746604894-8e07f0e1dc83d8",
+        "studentId": "student-demo",
+        "studentEmail": "student@example.com",
+        "studentName": "Demo Student",
+        "status": "pending",
+        "requestedAt": "2026-05-25T22:03:24.894Z"
+      }
+    ]
+  },
+  {
+    "id": "meet-1779723458358-8f3f1fb8e3eb78",
+    "roomName": "mentor-connect-live-meet-1779723458358-8f3f1fb8e3eb78",
+    "teacherId": "maths-aarav",
+    "teacherName": "Aman Sir",
+    "subject": "Maths",
+    "title": "phy",
+    "status": "available",
+    "availableAt": "2026-05-25T21:07",
+    "createdAt": "2026-05-25T15:37:38.358Z",
+    "joinUrl": "video-call.html?room=mentor-connect-live-meet-1779723458358-8f3f1fb8e3eb78",
+    "externalUrl": "https://meet.jit.si/mentor-connect-live-meet-1779723458358-8f3f1fb8e3eb78"
+  },
+  {
+    "id": "meet-1779722952026-cb3e87ed52e9b8",
+    "roomName": "mentor-connect-live-meet-1779722952026-cb3e87ed52e9b8",
+    "teacherId": "maths-aarav",
+    "teacherName": "Aman Sir",
+    "subject": "Maths",
+    "title": "phy",
+    "status": "available",
+    "availableAt": "2026-05-25T20:59",
+    "createdAt": "2026-05-25T15:29:12.026Z",
+    "joinUrl": "video-call.html?room=mentor-connect-live-meet-1779722952026-cb3e87ed52e9b8",
+    "externalUrl": "https://meet.jit.si/mentor-connect-live-meet-1779722952026-cb3e87ed52e9b8"
+  },
+  {
+    "id": "meet-1779722933351-9870447c1f214",
+    "roomName": "mentor-connect-live-meet-1779722933351-9870447c1f214",
+    "teacherId": "maths-aarav",
+    "teacherName": "Aman Sir",
+    "subject": "Maths",
+    "title": "phy",
+    "status": "available",
+    "availableAt": "2026-05-25T20:58",
+    "createdAt": "2026-05-25T15:28:53.351Z",
+    "joinUrl": "video-call.html?room=mentor-connect-live-meet-1779722933351-9870447c1f214",
+    "externalUrl": "https://meet.jit.si/mentor-connect-live-meet-1779722933351-9870447c1f214"
+  },
+  {
+    "id": "meet-1779722333984-4ec4cf0739953",
+    "roomName": "mentor-connect-live-meet-1779722333984-4ec4cf0739953",
+    "teacherId": "maths-aarav",
+    "teacherName": "Aman Sir",
+    "subject": "Maths",
+    "title": "phy",
+    "status": "available",
+    "availableAt": "2026-05-25T20:48",
+    "createdAt": "2026-05-25T15:18:53.984Z",
+    "joinUrl": "video-call.html?room=mentor-connect-live-meet-1779722333984-4ec4cf0739953",
+    "externalUrl": "https://meet.jit.si/mentor-connect-live-meet-1779722333984-4ec4cf0739953"
+  }
+]

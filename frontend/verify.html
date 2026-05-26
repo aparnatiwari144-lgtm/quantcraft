@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Verification | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="mentors.html">Find Teachers</a>
+      <a href="student-register.html">Student Register</a>
+      <a href="mentor-register.html">Mentor Register</a>
+      <a href="login.html">Login</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-title">
+      <h1>Email Verification</h1>
+      <p>Send and verify your account email. Demo code is 123456.</p>
+    </div>
+    <div id="message" hidden></div>
+    <section class="panel">
+      <form id="verifyForm" class="form">
+        <label>Email<input name="email" type="email" required></label>
+        <button class="button secondary" type="button" data-send-email-code>Send Verification Code</button>
+        <label>Code<input name="code" placeholder="123456" required></label>
+        <button class="button" type="submit">Verify Email</button>
+      
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+<script>
+  function verifyEmail() {
+    const email = document.getElementById("email").value.trim();
+    const code = document.getElementById("code").value.trim();
+
+    if (code === "123456") {
+      document.getElementById("status").innerText =
+        "Email verified successfully.";
+
+      document.getElementById("createAccountBtn").style.display = "block";
+
+      localStorage.setItem("verifiedEmail", email);
+    } else {
+      document.getElementById("status").innerText =
+        "Invalid verification code.";
+    }
+  }
+
+  function goToRegister() {
+    window.location.href = "register.html";
+  }
+</script>
+</body>
+</html>
+
+
+

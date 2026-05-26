@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="login.html?role=student">Student Login</a>
+      <a href="login.html?role=mentor">Mentor Login</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-title">
+      <h1 id="loginTitle">Login</h1>
+      <p id="loginHelp">Use any registered email from this local demo.</p>
+    </div>
+    <div id="message" hidden></div>
+    <section class="panel">
+      <form id="loginForm" class="form">
+        <label>Email<input name="email" type="email" required></label>
+        <label>Password<input name="password" type="password" required></label>
+        <button class="button" type="submit">Login</button>
+      </form>
+      <div class="role-register-links">
+        <a href="student-register.html">Create student account</a>
+        <a href="mentor-register.html">Create mentor account</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+

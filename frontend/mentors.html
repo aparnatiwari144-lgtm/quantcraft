@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Teachers | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="student-board.html">Student Board</a>
+      <a href="student-login.html">Student Login</a>
+      <a href="mentor-login.html">Mentor Login</a>
+      <a href="dashboard.html">Profile</a>
+      <span data-user-name></span>
+      <button data-logout hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="page-title">
+        <h1>Find Teachers</h1>
+        <p>Book 1:1 academic sessions by subject, rating, and availability.</p>
+      </div>
+      <input id="mentorSearch" class="search" placeholder="Search Maths, Chemistry, Physics">
+    </div>
+
+    <nav class="category-strip" aria-label="Teacher categories">
+      <button class="active" type="button" data-category="all">All Teachers</button>
+      <button type="button" data-category="maths">Maths</button>
+      <button type="button" data-category="chemistry">Chemistry</button>
+      <button type="button" data-category="physics">Physics</button>
+    </nav>
+
+    <section id="mentorList" class="mentor-grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+

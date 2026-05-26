@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login | Mentor Connect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="student-app-page">
+  <header class="navbar">
+    <a class="brand" href="index.html">Mentor Connect</a>
+    <nav class="nav-links">
+      <a href="student-register.html">Create Account</a>
+      <a href="mentors.html">Find Teachers</a>
+      <a href="mentor-login.html">Mentor Login</a>
+    </nav>
+  </header>
+
+  <main class="student-shell">
+    <section class="student-phone-preview">
+      <div class="student-logo-mark">MC</div>
+      <span class="badge">E-learning mentor app</span>
+      <h1>Welcome to your live learning space.</h1>
+      <p>Request mentor access, join approved calls, and submit feedback after every session.</p>
+      <div class="student-progress-dots"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="student-auth-card">
+      <div class="page-title">
+        <h1>Student Login</h1>
+        <p>Continue to your student board.</p>
+      </div>
+      <div id="message" hidden></div>
+      <form id="loginForm" class="form">
+        <label>Email<input name="email" type="email" value="student@example.com" required></label>
+        <label>Password<input name="password" type="password" value="student123" required></label>
+        <button class="button" type="submit">Login as Student</button>
+      </form>
+      <div class="student-auth-links">
+        <a href="student-register.html">Create student account</a>
+        <a href="mentor-login.html">I am a mentor</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    sessionStorage.setItem("mentor_connect_role", "student");
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
